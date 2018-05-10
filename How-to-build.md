@@ -1,4 +1,5 @@
 Currently only a Visual Studio 2013 Solution is available.
+Also a bit of fiddling around with the project settings is necessary. 
 
 ### 1. Download wxWidgets
 Download the wxWidgets source from [their homepage](https://www.wxwidgets.org/downloads/)
