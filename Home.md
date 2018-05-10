@@ -1,5 +1,4 @@
 Welcome to the msstyleEditor wiki!
 
-* User Wiki
-* How to build
-* .msstyles Format
+* [.msstyles Format](https://github.com/nptr/msstyleEditor/wiki/.msstyles-Format)
+* [How to build](https://github.com/nptr/msstyleEditor/wiki/How-to-build)
