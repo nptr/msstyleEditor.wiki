@@ -19,4 +19,6 @@ In the msstyleEditor project
   * #yourpath#\wxWidgets-3.0.2\lib\vc_x64_lib (for the 64bit wxWidgets build for example)
 
 
-
+### Notes
+I further deactivated some wxWidgets features i didn't require under 
+```\wxWidgets-3.0.2\include\wx\msw\setup.h``` to reduce the library size by quite a bit!
