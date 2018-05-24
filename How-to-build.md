@@ -23,4 +23,4 @@ In the msstyleEditor project
 I further deactivated some wxWidgets features i didn't require under 
 ```\wxWidgets-3.0.2\include\wx\msw\setup.h``` to reduce the library size by quite a bit!
 You can see the configuration here: [setup.h](https://github.com/nptr/msstyleEditor/wiki/modified-setup.h).
-Note that i removed more than required. Removing assertions (via wxDEBUG_LEVEL), some HTML/XML stuff and support for TIFF etc. already made most of the size reduction.
+Note that i removed more than necessary. Removing assertions (via wxDEBUG_LEVEL), some HTML/XML stuff and support for TIFF etc. had the most impact, the effect of a lot ot the other options was minimal to none.
