@@ -27,3 +27,8 @@ The figure below should give you a good idea how visual styles work.
 This is basically what you see in msstyleEditor. No abstraction over the internals is done. Things are named and structured as they were by the developers at Microsoft.
 
 ## Classes, Parts, States and Properties
+You already saw that the properties are structured top-down in a tree-like fashion. The toplevel items are called `Classes` and assemble all the settings that make up a class of control or other "large" object. In the figure above you saw examples such as Button or Window.
+
+The next level of items are called "Parts". They typically represent parts of the larger object they belong to. Examples are `FRAMELEFT` (left frame) and `MAXBUTTON` (maximize button) for the `Window` class. Parts can only "hold" states; the lowest level of grouping.
+
+`States` as the name lets suspect, represent the states (a part of) a control can be in. The `FRAMELEFT` part of our Window can be in states "ACTIVE" and "INACTIVE" for example. Depending on the state a control is in, Windows uses the properties from that state to paint it. Properties shared across states are in a special "non-state" that msstyleEditor calls "Common".
