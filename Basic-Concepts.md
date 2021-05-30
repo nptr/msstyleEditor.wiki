@@ -31,4 +31,4 @@ You already saw that the properties are structured top-down in a tree-like fashi
 
 The next level of items are called "Parts". They typically represent parts of the larger object they belong to. Examples are `FRAMELEFT` (left frame) and `MAXBUTTON` (maximize button) for the `Window` class. Parts can only "hold" states; the lowest level of grouping.
 
-`States` as the name lets suspect, represent the states (a part of) a control can be in. The `FRAMELEFT` part of our Window can be in states "ACTIVE" and "INACTIVE" for example. Depending on the state a control is in, Windows uses the properties from that state to paint it. Properties shared across states are in a special "non-state" that msstyleEditor calls "Common".
+`States` as the name lets suspect, represent the states (a part of) a control can be in. The `FRAMELEFT` part of our Window can be in states `ACTIVE` and `INACTIVE` for example. Depending on the state a control is in, Windows uses the properties from that state to paint it. Properties shared across states are in a special "non-state" that msstyleEditor calls `Common`.
