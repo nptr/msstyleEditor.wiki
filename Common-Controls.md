@@ -2,7 +2,7 @@ This section will cover the most common controls and their respective location i
 to real windows controls. If an application decided to draw its own controls without honoring the system (visual style) parameters you are out of
 luck and will have to modify the application in question.
 
-The common controls are easy to find if you know their names. Their parts are also labeled very intuitively, so you should have no problem figuring out their purpose. Nonetheless, find a map below:
+The common controls are easy to find if you know their names. Their parts are also labeled very intuitively, so you should have no problem figuring out their purpose. Nonetheless, find a rough map below:
 
 <table>
 <tr>
@@ -12,6 +12,7 @@ The common controls are easy to find if you know their names. Their parts are al
 <tr>
 <td>
 
+0. Menu
 1. Button > PUSHBUTTON
 2. Button > RADIOBUTTON
 4. Button > CHECKBOX
