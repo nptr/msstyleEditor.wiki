@@ -33,5 +33,6 @@ The next level of items are called "Parts". They typically represent parts of th
 
 `States` as the name lets suspect, represent the states (a part of) a control can be in. The `FRAMELEFT` part of our Window can be in states `ACTIVE` and `INACTIVE` for example. Depending on the state a control is in, Windows uses the properties from that state to paint it. Properties shared across states are in a special "non-state" that msstyleEditor calls `Common`.
 
-### Properties
-The actual configuration parameters. These you'll be changing. There are a bunch, TODO
+The screenshot below shows the location of the aforementioned items in msstyleEditors UI.
+
+![Ui of the msstyleEditor](https://user-images.githubusercontent.com/5485569/39672137-b5960a2c-5124-11e8-9c96-18f5dc17b795.png)
