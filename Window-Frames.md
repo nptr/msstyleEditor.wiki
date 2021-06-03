@@ -8,7 +8,7 @@ The first part is rather self explanatory. In the image below you see the most i
 <table>
 <tr>
 <th>Class Name / Location</th>
-<th>Window Active & Inactive</th>
+<th>Window Inactive & Active</th>
 </tr>
 <tr>
 <td>
