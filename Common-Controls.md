@@ -32,7 +32,7 @@ The common controls are easy to find if you know their names. Their parts are al
 </td>
 <td>
 
-![CommonControls](https://user-images.githubusercontent.com/5485569/120539241-b6670a80-c3e7-11eb-990a-6ca68e4143bd.png)
+![CommonControls](https://user-images.githubusercontent.com/5485569/120695544-d233e480-c4ab-11eb-9d3a-7b837fbef162.png)
 
 </td>
 </tr>
