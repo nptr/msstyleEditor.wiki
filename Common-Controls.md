@@ -12,9 +12,9 @@ The common controls are easy to find if you know their names. Their parts are al
 <tr>
 <td>
 
-0. Menu
-1. Button > PUSHBUTTON
-2. Button > RADIOBUTTON
+1. Menu
+2. Button > PUSHBUTTON
+3. Button > RADIOBUTTON
 4. Button > CHECKBOX
 5. Edit
 6. Combobox
@@ -27,7 +27,7 @@ The common controls are easy to find if you know their names. Their parts are al
 13. Listbox
 14. ListView
 15. TreeView
-
+16. ScrollBar
 
 </td>
 <td>
