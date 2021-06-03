@@ -13,12 +13,12 @@ The common controls are easy to find if you know their names. Their parts are al
 <td>
 
 1. Menu
-2. Button > PUSHBUTTON
-3. Button > RADIOBUTTON
-4. Button > CHECKBOX
+2. Button > <br/>PUSHBUTTON
+3. Button > <br/>RADIOBUTTON
+4. Button > <br/>CHECKBOX
 5. Edit
 6. Combobox
-7. Button > GROUPBOX
+7. Button > <br/>GROUPBOX
 8. Spin
 9. Link
 10. Tab
