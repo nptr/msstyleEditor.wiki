@@ -6,7 +6,7 @@ The common controls are easy to find if you know their names. Their parts are al
 
 <table>
 <tr>
-<th>Location</th>
+<th>Class Name / Location</th>
 <th>Example</th>
 </tr>
 <tr>
