@@ -14,7 +14,7 @@ Once you exported the atlas, you will be able to identify most parts in it quick
 
 ### Part Map - Easy
 
-The first part is rather self explanatory. In the image below you see the most important parts marked. Not shown is for example is the rare HELPBUTTON but that is handled analog to the MIN/MAX/RESTORE buttons. Also not shown are the [?]BUTTONGLOW items which are just the mouse over effects.
+The first part is rather self explanatory. In the image below you see the most important parts marked. Not shown is for example is the rare HELPBUTTON but that is handled analog to the MIN/MAX/RESTORE buttons. Also not shown are the BUTTONGLOW items which are just the mouse over effects.
 
 <table>
 <tr>
