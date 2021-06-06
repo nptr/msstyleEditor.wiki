@@ -1,4 +1,4 @@
-[THIS PAGE IS INCOMPLETE. FEEL FREE TO CONTRIBUTE.]
+[THIS PAGE IS INCOMPLETE. MORE DETAILS ARE NECESSARY. FEEL FREE TO CONTRIBUTE.]
 
 The Windows Explorer makes use of various controls and customizes them further. In the image below some of its major parts are highlighted
 and their classes listed. Please note that this is a general and possibly incomplete overview and requires you to do some digging.
