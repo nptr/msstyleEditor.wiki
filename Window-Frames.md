@@ -1,5 +1,5 @@
 There are two different locations for the window frames and other components. The `Window` class and the `DWMWindow` class.
-* `Window` represents the a lightweight design that is used when you disable "Aero Glass, "window transparency or you see for a few seconds when the DWM ("Desktop Window Manager") crashes. It's what the "Aero Basic" design was implemented with.
+* `Window` is a lightweight window scaffolding that is used when you disable "Aero Glass, "window transparency or you see for a few seconds when the DWM ("Desktop Window Manager") crashes. It's what the "Aero Basic" design was implemented with.
 * `DWMWindow` is the default nowadays and supports transparency. I'll thus focus on it here, and because it's a bit more complex. 
 
 ### The Image Atlas
