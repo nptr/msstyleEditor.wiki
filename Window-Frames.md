@@ -1,8 +1,9 @@
 There are two different locations for the window frames and other components. The `Window` class and the `DWMWindow` class.
-The first represents the lightweight "Basic" design that is used when you disable Windows Aero, window transparency or you see for a few seconds when the DWM crashes. You typically don't need to bother modding it. The second one is the one is the default and you see it daily. I'll thus only show the `DWMWindow` class.
+* `Window` represents the a lightweight design that is used when you disable "Aero Glass, "window transparency or you see for a few seconds when the DWM ("Desktop Window Manager") crashes. It's what the "Aero Basic" design was implemented with.
+* `DWMWindow` is the default nowadays and supports transparency. I'll thus focus on it here, and because it's a bit more complex. 
 
 ### The Image Atlas
-For the DWMWindow class, there is just one image resource that hold all components of the window. Such an image is called an "image atlas".
+For the DWMWindow class, there is just one image resource that holds all components of the window. Such an image is called an "image atlas".
 Its located in DWMWindow > Common Properties > IMAGEATLAS and is an image that is supposed to be exported, modified externally and re-imported.
 The parts of DWMWindow, such as CLOSEBUTTON just reference a part of this image via their ATLASRECT property. 
 
