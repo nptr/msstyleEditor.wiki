@@ -35,7 +35,7 @@ The next level of items are called "Parts". They typically represent parts of th
 
 The screenshot below shows the location of the aforementioned items in msstyleEditors UI.
 
-![Ui of the msstyleEditor](https://user-images.githubusercontent.com/5485569/39672137-b5960a2c-5124-11e8-9c96-18f5dc17b795.png)
+![Ui of the msstyleEditor](https://user-images.githubusercontent.com/5485569/154944873-e6f03424-6c8f-4114-8f15-6f1af7343f1b.png)
 
 ### Inheritance
 You will also encounter classes with :: in their names, such as BrowserTab::Tab. This means that the BrowserTab class inherits the parts, properties and states of Tab, and just defines a few that override existing ones or are an addition. With this concept, duplication of properties is minimized and further provides a single place for common properties.
