@@ -1,3 +1,5 @@
+Kindly contributed by [@Undisputed00x](https://github.com/Undisputed00x).
+
 <table>
 <tr>
 <th>Classes / Locations</th>
