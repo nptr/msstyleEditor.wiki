@@ -5,6 +5,7 @@ User Wiki
 * [Window Frames](https://github.com/nptr/msstyleEditor/wiki/Window-Frames)
 * [Explorer](https://github.com/nptr/msstyleEditor/wiki/Explorer)
 * [Desktop](https://github.com/nptr/msstyleEditor/wiki/Desktop)
+* [Control Panel](https://github.com/nptr/msstyleEditor/wiki/Control-Panel)
 
 
 Technical Wiki
